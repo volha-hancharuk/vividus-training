@@ -12,5 +12,12 @@
         "storyPattern": "Task_5.*",
         "scenarioPattern": "Log in as a User.*",
         "stepPattern": "Then number of elements found by .* is.*"
+    },
+    "BUG-003": {
+        "type": "Internal",
+        "assertionPattern": "Checking if .*",
+        "storyPattern": "Task_8.*",
+        "scenarioPattern": "Validate order summary and complete order.*",
+        "stepPattern": "Then .* is EQUAL_TO.*"
     }
 }
